@@ -1,0 +1,4 @@
+interface:
+  display_name: "巡检变化与异常"
+  short_description: "只读检查文件、作业、信箱及回执变化，将待复核事件去重保存在本地队列"
+  default_prompt: "用 $monitor-changes 检查已登记的监测项，列出需要人工复核的变化。"

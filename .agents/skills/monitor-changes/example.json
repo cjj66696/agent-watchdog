@@ -1,0 +1,14 @@
+{
+  "watches": [
+    {
+      "id": "settings",
+      "kind": "file",
+      "path": "example.json"
+    },
+    {
+      "id": "review",
+      "kind": "deadline",
+      "at": "2030-01-01T08:00:00+08:00"
+    }
+  ]
+}
